@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: cyber-safety-club-22
+    runtime: node
+    plan: free
+    buildCommand: npm install --ignore-scripts
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - key: INSTRUCTOR_PASSWORD
+        sync: false

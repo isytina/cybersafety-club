@@ -1,0 +1,1 @@
+{"name":"cyber-safety-club-22","version":"2.2.0","private":true,"description":"Little Heroes Academy hybrid courseware demonstration","scripts":{"start":"node server.js","test":"node --test tests/api.test.js"},"engines":{"node":">=22"},"dependencies":{}}
